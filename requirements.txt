@@ -1,0 +1,15 @@
+# Dependencias principales
+langchain>=1.2.2
+langchain-groq>=1.1.1
+langchain-community>=0.4.1
+langchain-huggingface>=1.2.0
+
+# Vector store y embeddings
+faiss-cpu>=1.13.2
+sentence-transformers>=5.2.2
+
+# Procesamiento de PDFs
+PyMuPDF>=1.27.1
+
+# Frontend
+streamlit>=1.54.0
